@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the model-integrity tests and notebook restore.
+data/*.csv -text
+notebooks/*.ipynb -text
+artifacts/*.pkl binary
